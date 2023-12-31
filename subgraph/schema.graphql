@@ -1,0 +1,17 @@
+type Pool @entity {
+  id: ID!
+  stakingToken: Bytes!
+  rewardToken: Bytes!
+  rewardRate: BigInt!
+  totalStaked: BigInt!
+  totalRewardsPaid: BigInt!
+  updatedAt: BigInt!
+}
+
+type UserStake @entity {
+  id: ID!
+  pool: Pool!
+  user: Bytes!
+  amount: BigInt!
+  rewardsClaimed: BigInt!
+}
